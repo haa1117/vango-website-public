@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-label="Vango Website system overview" font-family="Helvetica, Arial, sans-serif">
+<rect width="900" height="392" rx="16" fill="#0f172a"/>
+<rect x="24" y="24" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="48" fill="#94a3b8" font-size="13" font-weight="bold">Site</text>
+<rect x="40.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="138.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">Home</text>
+<rect x="248.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="346.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">About</text>
+<rect x="456.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="554.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">Contact</text>
+<rect x="664.0" y="60" width="196.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="762.0" y="86" fill="#e2e8f0" font-size="13" text-anchor="middle">Legal</text>
+<path d="M450.0 120 v22 m-6 -6 l6 8 l6 -8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+<rect x="24" y="150" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="174" fill="#94a3b8" font-size="13" font-weight="bold">Hosting</text>
+<rect x="40.0" y="186" width="404.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="242.0" y="212" fill="#e2e8f0" font-size="13" text-anchor="middle">Firebase Hosting</text>
+<rect x="456.0" y="186" width="404.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="658.0" y="212" fill="#e2e8f0" font-size="13" text-anchor="middle">Redirects</text>
+<path d="M450.0 246 v22 m-6 -6 l6 8 l6 -8" stroke="#38bdf8" stroke-width="2" fill="none"/>
+<rect x="24" y="276" width="852" height="92" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="40" y="300" fill="#94a3b8" font-size="13" font-weight="bold">App</text>
+<rect x="40.0" y="312" width="820.0" height="42" rx="8" fill="#0f172a" stroke="#38bdf8"/>
+<text x="450.0" y="338" fill="#e2e8f0" font-size="13" text-anchor="middle">Flutter web under /app/</text>
+</svg>
