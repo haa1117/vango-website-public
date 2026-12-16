@@ -12,7 +12,7 @@ Families and drivers looking at the service.
 
 - **Pages.** Home, About, Contact, Privacy and Terms.
 - **Themes and motion.** Light and dark, with motion effects.
-- **Handover to the app.** Sign-in, demo and invitation links lead into the web app.
+- **Handover to the app.** Sign-in and invitation links lead into the web app.
 
 ## Screens shown in this showcase
 

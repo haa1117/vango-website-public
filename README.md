@@ -44,7 +44,7 @@ The image is a capture of the public site's questions section.
 
 - **Pages.** Home, About, Contact, Privacy and Terms.
 - **Themes and motion.** Light and dark, with motion effects.
-- **Handover to the app.** Sign-in, demo and invitation links lead into the web app.
+- **Handover to the app.** Sign-in and invitation links lead into the web app.
 
 ## Engineering Highlights
 
